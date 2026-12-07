@@ -11,3 +11,4 @@ Lightweight, zero-dependency Python library implementing classic root-finding al
 
 ```bash
 python solvers.py
+python -m unittest test_solvers.py
